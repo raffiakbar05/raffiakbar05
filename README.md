@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently studying on **SMK TELKOM SIDOARJO**
 
-- 🌱 I’m currently learning **UI/UX Designer & Frontend**
+- 🌱 I’m currently learning **UI Designer & Frontend**
 
 - 👯 I’m looking to collaborate on [https://github.com/raffiakbar05](https://github.com/raffiakbar05)
 
